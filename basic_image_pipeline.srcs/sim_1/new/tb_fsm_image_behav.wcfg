@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_fsm_image_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="axi_datamover_pkg" />
+            <top_module name="axi_dma_pkg" />
+            <top_module name="axi_vip_pkg" />
+            <top_module name="axi_vip_pkg" />
+            <top_module name="glbl" />
+            <top_module name="image_pipeline_axi_vip_0_0_pkg" />
+            <top_module name="ipif_pkg" />
+            <top_module name="std" />
+            <top_module name="tb_fsm_image" />
+            <top_module name="vcomponents" />
+            <top_module name="xil_common_vip_pkg" />
+            <top_module name="xil_common_vip_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="3.782851 us"></ZoomEndTime>
+      <Cursor1Time time="207.190000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="116"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject type="logic" fp_name="/tb_fsm_image/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/rst_n">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/s_axis_tvalid">
+      <obj_property name="ElementShortName">s_axis_tvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tvalid</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/s_axis_tlast">
+      <obj_property name="ElementShortName">s_axis_tlast</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tlast</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/s_axis_tready">
+      <obj_property name="ElementShortName">s_axis_tready</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tready</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/ADCS_LED">
+      <obj_property name="ElementShortName">ADCS_LED</obj_property>
+      <obj_property name="ObjectShortName">ADCS_LED</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_fsm_image/DUT/image_pipeline_i/fsm_image_0/inst/current_state">
+      <obj_property name="ElementShortName">current_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">current_state[1:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/DUT/image_pipeline_i/fsm_image_0/inst/fsm_start">
+      <obj_property name="ElementShortName">fsm_start</obj_property>
+      <obj_property name="ObjectShortName">fsm_start</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/DUT/image_pipeline_i/fsm_image_0/inst/dma_done">
+      <obj_property name="ElementShortName">dma_done</obj_property>
+      <obj_property name="ObjectShortName">dma_done</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_fsm_image/DUT/image_pipeline_i/fsm_image_0/inst/adcs_tx">
+      <obj_property name="ElementShortName">adcs_tx</obj_property>
+      <obj_property name="ObjectShortName">adcs_tx</obj_property>
+   </wvobject>
+</wave_config>
