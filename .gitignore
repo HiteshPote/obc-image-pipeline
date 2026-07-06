@@ -42,7 +42,14 @@ unisims
 *.a
 *.sa
 *.so
+*.dll
 *.lib
+
+## Vivado-regenerated per-simulator launch scaffolding (auto-recreated on demand,
+## not needed for anyone else to open/build/simulate the project).
+## Matches "<project>.ip_user_files/..." regardless of project name.
+*.ip_user_files/sim_scripts/
+*.ip_user_files/mem_init_files/
 
 ## dirs
 vivado.cache/

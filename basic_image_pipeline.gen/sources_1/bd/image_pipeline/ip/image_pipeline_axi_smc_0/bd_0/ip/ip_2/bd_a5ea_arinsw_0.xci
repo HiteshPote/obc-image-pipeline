@@ -2,7 +2,7 @@
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
     "xci_name": "bd_a5ea_arinsw_0",
-    "cell_name": "switchboards/ar_la_in_swbd",
+    "cell_name": "ar_la_in_swbd",
     "component_reference": "xilinx.com:ip:sc_switchboard:1.0",
     "ip_revision": "9",
     "gen_directory": ".",
@@ -398,5 +398,5 @@
       }
     }
   },
-  "checksum": "7571b58c"
+  "checksum": "73f3ece2"
 }

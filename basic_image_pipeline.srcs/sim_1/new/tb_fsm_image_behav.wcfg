@@ -50,6 +50,11 @@
       <obj_property name="ElementShortName">s_axis_tready</obj_property>
       <obj_property name="ObjectShortName">s_axis_tready</obj_property>
    </wvobject>
+   <wvobject type="array" fp_name="/tb_fsm_image/s_axis_tdata">
+      <obj_property name="ElementShortName">s_axis_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axis_tdata[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
    <wvobject type="logic" fp_name="/tb_fsm_image/ADCS_LED">
       <obj_property name="ElementShortName">ADCS_LED</obj_property>
       <obj_property name="ObjectShortName">ADCS_LED</obj_property>

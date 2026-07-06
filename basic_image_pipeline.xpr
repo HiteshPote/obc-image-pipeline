@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="72" Path="basic_image_pipeline.xpr">
+<Project Product="Vivado" Version="7" Minor="72" Path="/home/hp/Desktop/obc-image-pipeline/basic_image_pipeline.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="a5aa3f2426714d15ae38b7484182aac0"/>
@@ -95,18 +95,6 @@
         <CompFileExtendedInfo CompFileName="image_pipeline.bd" FileRelPathName="ip/image_pipeline_axi_gpio_0_0/image_pipeline_axi_gpio_0_0.xci">
           <Proxy FileSetName="image_pipeline_axi_gpio_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="image_pipeline.bd" FileRelPathName="ip/image_pipeline_axi_mem_intercon_imp_auto_pc_0/image_pipeline_axi_mem_intercon_imp_auto_pc_0.xci">
-          <Proxy FileSetName="image_pipeline_axi_mem_intercon_imp_auto_pc_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="image_pipeline.bd" FileRelPathName="ip/image_pipeline_axi_mem_intercon_imp_auto_pc_1/image_pipeline_axi_mem_intercon_imp_auto_pc_1.xci">
-          <Proxy FileSetName="image_pipeline_axi_mem_intercon_imp_auto_pc_1"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="image_pipeline.bd" FileRelPathName="ip/image_pipeline_axi_mem_intercon_imp_auto_us_0/image_pipeline_axi_mem_intercon_imp_auto_us_0.xci">
-          <Proxy FileSetName="image_pipeline_axi_mem_intercon_imp_auto_us_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="image_pipeline.bd" FileRelPathName="ip/image_pipeline_axi_mem_intercon_imp_auto_us_1/image_pipeline_axi_mem_intercon_imp_auto_us_1.xci">
-          <Proxy FileSetName="image_pipeline_axi_mem_intercon_imp_auto_us_1"/>
-        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="image_pipeline.bd" FileRelPathName="ip/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0.xci">
           <Proxy FileSetName="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0"/>
         </CompFileExtendedInfo>
@@ -177,8 +165,12 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-
       <File Path="$PSRCDIR/sim_1/new/tb_fsm_image_behav.wcfg">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/frame_hyperspectral_16x16.mem">
         <FileInfo>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
@@ -208,7 +200,6 @@
         <Option Name="Dmv" Val=""/>
         <Option Name="xsim.simulate.runtime" Val="all"/>
         <Option Name="xsim.simulate.log_all_signals" Val="true"/>
-
       </Config>
     </FileSet>
     <FileSet Name="utils_1" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
@@ -262,30 +253,6 @@
     <FileSet Name="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0" RelGenDir="$PGENDIR/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0">
       <Config>
         <Option Name="TopModule" Val="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="image_pipeline_axi_mem_intercon_imp_auto_us_1" Type="BlockSrcs" RelSrcDir="$PSRCDIR/image_pipeline_axi_mem_intercon_imp_auto_us_1" RelGenDir="$PGENDIR/image_pipeline_axi_mem_intercon_imp_auto_us_1">
-      <Config>
-        <Option Name="TopModule" Val="image_pipeline_axi_mem_intercon_imp_auto_us_1"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="image_pipeline_axi_mem_intercon_imp_auto_pc_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/image_pipeline_axi_mem_intercon_imp_auto_pc_0" RelGenDir="$PGENDIR/image_pipeline_axi_mem_intercon_imp_auto_pc_0">
-      <Config>
-        <Option Name="TopModule" Val="image_pipeline_axi_mem_intercon_imp_auto_pc_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="image_pipeline_axi_mem_intercon_imp_auto_us_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/image_pipeline_axi_mem_intercon_imp_auto_us_0" RelGenDir="$PGENDIR/image_pipeline_axi_mem_intercon_imp_auto_us_0">
-      <Config>
-        <Option Name="TopModule" Val="image_pipeline_axi_mem_intercon_imp_auto_us_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="image_pipeline_axi_mem_intercon_imp_auto_pc_1" Type="BlockSrcs" RelSrcDir="$PSRCDIR/image_pipeline_axi_mem_intercon_imp_auto_pc_1" RelGenDir="$PGENDIR/image_pipeline_axi_mem_intercon_imp_auto_pc_1">
-      <Config>
-        <Option Name="TopModule" Val="image_pipeline_axi_mem_intercon_imp_auto_pc_1"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -385,42 +352,6 @@
       <RQSFiles/>
     </Run>
     <Run Id="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_synth_1" Type="Ft3:Synth" SrcSet="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_us_1_synth_1" Type="Ft3:Synth" SrcSet="image_pipeline_axi_mem_intercon_imp_auto_us_1" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_us_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_1_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_1_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_pc_0_synth_1" Type="Ft3:Synth" SrcSet="image_pipeline_axi_mem_intercon_imp_auto_pc_0" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_pc_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_us_0_synth_1" Type="Ft3:Synth" SrcSet="image_pipeline_axi_mem_intercon_imp_auto_us_0" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_us_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_pc_1_synth_1" Type="Ft3:Synth" SrcSet="image_pipeline_axi_mem_intercon_imp_auto_pc_1" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_pc_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_1_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_1_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
         <Step Id="synth_design"/>
@@ -566,74 +497,6 @@
       <RQSFiles/>
     </Run>
     <Run Id="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_upgraded_ipi_imp_xbar_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_us_1_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_us_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="image_pipeline_axi_mem_intercon_imp_auto_us_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_1_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_pc_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_pc_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="image_pipeline_axi_mem_intercon_imp_auto_pc_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_us_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_us_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="image_pipeline_axi_mem_intercon_imp_auto_us_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_us_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2026"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="image_pipeline_axi_mem_intercon_imp_auto_pc_1_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="image_pipeline_axi_mem_intercon_imp_auto_pc_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="image_pipeline_axi_mem_intercon_imp_auto_pc_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/image_pipeline_axi_mem_intercon_imp_auto_pc_1_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
         <Step Id="init_design"/>

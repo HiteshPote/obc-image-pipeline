@@ -5,7 +5,7 @@ import image_pipeline_axi_vip_0_0_pkg::*;
 
 module tb_fsm_image();
 
-localparam NUM_PIXELS = 16;
+localparam NUM_PIXELS = 4096;
 localparam BYTES_PER_PIX = 4;
 localparam FRAME_BYTES = NUM_PIXELS * BYTES_PER_PIX;
 
@@ -23,6 +23,9 @@ logic s_axis_tvalid = 0;
 logic s_axis_tlast = 0;
 wire s_axis_tready;
 logic [3:0] s_axis_tkeep = 4'hF;
+
+logic [15:0] frame_mem [0:8191];
+initial $readmemh("frame_hyperspectral_16x16.mem", frame_mem);
 
 wire ADCS_LED;
 
@@ -105,7 +108,7 @@ task send_test_frame(input int num_pixels);
     for (i = 0; i < num_pixels; i++) begin
         @(posedge clk);
         s_axis_tvalid = 1;
-        s_axis_tdata = i;
+        s_axis_tdata = {frame_mem[2*i+1], frame_mem[2*i]};
         s_axis_tlast = (i == num_pixels - 1);
         @(posedge clk iff s_axis_tready);
         s_axis_tvalid = 0;
@@ -118,7 +121,7 @@ endtask
 
 // Simulation sequence
 initial begin
-    #20000;
+    #200000;
     $display("[%0t] Watchdog Timeout", $time);
     $fatal(1, "Simulation terminated");
 end
